@@ -1,0 +1,80 @@
+ 
+
+🔹🔹1. JavaScript Fundamentals & Basics
+
+What is JavaScript? How is it different from Java?
+What are primitive and non-primitive data types in JS?
+What is the difference between var, let, and const?
+What is the difference between undefined and null?
+What is NaN? How to check if a value is NaN?
+Explain the difference between == and === in JavaScript.
+What is Hoisting in JavaScript?
+What is the difference between global, block, and function scope?
+Explain 'this' keyword in JavaScript with examples.
+
+
+🔹🔹2. Functions in JavaScript
+
+What is the purpose of the return statement in a function?
+What is the difference between function declaration and function expression?
+What are Arrow Functions? How are they different from regular functions?
+What are Callback Functions?
+What is a Closure? Give an example.
+What are Higher-Order Functions? Give examples.
+What is an Immediately Invoked Function Expression (IIFE)?
+ 
+🔹🔹3. Arrays, Objects & Looping
+
+What are JavaScript objects, and how are they different from arrays?
+What are array methods like map(), filter(), reduce(), forEach()? Explain with examples.
+How can you iterate through the properties of an object?
+What is the difference between for, for...in, and for...of loops?
+ 
+What are Object.keys(), Object.values(), and Object.entries()?
+Explain the difference between shallow copy and deep copy of objects.
+
+🔹🔹4. Prototypes & Object-Oriented JavaScript
+
+What is the prototype chain?
+What are classes in JavaScript? How do they work?
+Explain inheritance in JavaScript.
+
+🔹🔹5. Asynchronous JavaScript
+
+Difference between synchronous and asynchronous JavaScript?
+What is the Event Loop in JavaScript?
+What are Promises? Explain with an example.
+What is async/await? How does it work?
+What are fetch API and XMLHttpRequest?
+
+🔹🔹6. Working with the DOM
+
+What is DOM? How to manipulate DOM elements using JavaScript?
+How do you select elements in the DOM using JavaScript?
+What is the difference between querySelector and getElementById?
+How do you add, remove, or modify DOM elements?
+
+🔹🔹7. Events & Event Handling
+
+What are event listeners in JavaScript?
+How to add and remove event listeners in JavaScript?
+What is Event Bubbling and Event Capturing?
+Difference between event.preventDefault() and event.stopPropagation?
+
+🔹🔹8. Error Handling
+How does error handling work in JavaScript?
+What is the purpose of try, catch, and finally blocks?
+ 
+
+🔹🔹9. Modern JavaScript (ES6+) Features
+
+What is destructuring in JavaScript (object and array destructuring)?
+What is destructuring assignment in nested objects/arrays?
+What is the spread operator and rest operator?
+What are template literals in JavaScript?
+What is JSON? How to parse and stringify JSON data in JS?
+What is a Module in JavaScript? How to export and import modules?
+
+🔹🔹10. Browser APIs, Storage & Optimization
+What is the purpose of localStorage, sessionStorage, and cookies?
+ 

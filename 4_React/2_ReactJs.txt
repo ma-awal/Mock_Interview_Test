@@ -1,0 +1,52 @@
+  🔹1.React Fundamentals & Basics
+
+    What is React.js? Why is it used?
+    What is the Virtual DOM? How does it work in React?
+    What are Components in React? Types of components? (Functional & Class-based)
+    What is JSX? Why do we use it?
+    What are Props in React? How to pass data between components?
+    What is State in React? How is it different from Props?
+    What is the difference between controlled and uncontrolled components?
+    What is conditional rendering in React? How to implement it?
+
+🔹2. React Hooks (Core)
+
+    What are Hooks in React? Why were they introduced?
+    What is useState()? How does it work?
+    What is useEffect()? Explain with example.
+    What is useContext()? How to use React Context API?
+    
+🔹3. Component Communication & State Management
+
+    What is prop drilling and how can it be avoided?
+    What is lifting state up in React?
+    What are higher-order components (HOCs)?
+ 
+🔹4. React Advanced Hooks and  Concepts
+
+    What is useReducer()? When should we use it? 
+    What is useRef()? How to use it?
+    What are React Fragments? Why use them?
+    What are React Portals? When to use them?
+    What are keys in React and why are they important?
+ 
+🔹5. Handling API & Forms
+
+    How to make API calls in React? (Using fetch/axios)
+    How to handle forms in React? What is controlled form?
+    How to do form validation in React?
+
+🔹6. Performance  Optimization
+
+    What is React.memo()? How does it help in performance?
+    What is lazy loading in React? How to implement code splitting?
+    What is useCallback() and useMemo()? How and when to use them?
+ 
+🔹7. Routing with React Router
+
+    What is React Router? Why do we use it?
+    Difference between BrowserRouter, Routes, and Route.
+    What is the use of Link and NavLink in React Router?
+    How to handle route parameters and navigate programmatically in React Router?
+
+ 
